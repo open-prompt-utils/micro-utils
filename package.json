@@ -1,7 +1,11 @@
 {
   "name": "@open-prompt-utils/micro-utils",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Zero-dependency string utilities for AI prompts.",
+  "repository": {
+  "type": "git",
+  "url": "git+https://github.com/open-prompt-utils/micro-utils.git"
+  },
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
