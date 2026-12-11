@@ -35,7 +35,11 @@ jobs:
         run: npm run build
         
       - name: Publish package
-        run: npm publish --provenance --access public
+        # Provenance disabled: rekor.sigstore.dev returning 500 on /api/v1/log/entries (2026-12-11).
+        # Re-enable with --provenance once Sigstore is healthy.
+        run: npm publish --access public
+        env:
+          NPM_CONFIG_PROVENANCE: "false"
       
       - name: Upload npm logs
         if: failure()
